@@ -10,22 +10,21 @@ Runtime store: `sdkwork-communication-missory-repository-sqlx` implementing the
 
 ## Initialization state
 
-The module uses `baselineStrategy: baseline-plus-migrations`:
+This module is in **initialization state** for greenfield deployments:
 
-1. **Baseline** — `ddl/baseline/postgres/0001_missory_baseline.sql` is the authoritative
-   greenfield DDL snapshot.
-2. **Migrations** — `migrations/postgres/` carries ordered, idempotent post-baseline
-   changes for already-initialized databases. Applied migrations are never edited.
+1. **Baseline** — `database/ddl/baseline/{engine}/0001_missory_baseline.sql` contains the full DDL snapshot.
+2. **Migrations** — `database/migrations/{engine}/` is reserved for post-GA incremental schema changes only. It is intentionally empty at initialization.
 3. **Drift** — run `pnpm db:drift:check` before release.
 
 ## Commands
 
 ```bash
-pnpm db:validate            # framework standard check
-pnpm db:plan                # show pending lifecycle work
-pnpm db:init                # create schema and apply the baseline
-pnpm db:migrate             # apply migrations
-pnpm db:seed                # apply the default seed profile and locale
-pnpm db:status              # applied revisions and state
-pnpm db:drift:check         # compare live schema with the contract
+pnpm run db:validate
+pnpm run db:materialize:contract
+pnpm run db:plan
+pnpm run db:init
+pnpm run db:migrate
+pnpm run db:seed
+pnpm run db:status
+pnpm run db:drift:check
 ```
