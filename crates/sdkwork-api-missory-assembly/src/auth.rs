@@ -112,10 +112,11 @@ impl DomainContextInjector for MissoryContextInjector {
         ) else {
             return;
         };
-        let organization_id = principal
-            .organization_id()
-            .and_then(|raw| raw.parse::<u64>().ok())
-            .unwrap_or(0);
+        // Canonical numeric organization scope: string-plane enterprise
+        // ids (`iamorg-<uuid>`) project deterministically instead of
+        // collapsing to the tenant sentinel.
+        let organization_id =
+            sdkwork_utils_rust::organization_scope_id(principal.organization_id()).unwrap_or(0);
         request.extensions_mut().insert(MissoryRequestContext::new(
             tenant_id,
             organization_id,
