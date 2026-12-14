@@ -12,5 +12,9 @@
   ],
   "appApiBaseUrl": "/",
   "backendApiBaseUrl": "/",
-  "openApiBaseUrl": "/"
+  "driveAppApiBaseUrl": "/",
+  "appbaseAppApiBaseUrl": "/",
+  "deployAppApiBaseUrl": "/",
+  "openApiBaseUrl": "/",
+  "sdkBaseUrl": "/"
 }
