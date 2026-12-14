@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "kind": "sdkwork.brand-domains",
-  "primary": "sdkwork.com",
+  "primary": "birdcoder.com",
   "bases": [
     "sdkwork.com",
     "aidaxuesheng.com",
@@ -23,16 +23,16 @@
   ],
   "environments": {
     "development": {
-      "primary": "sdkwork.com"
+      "primary": "birdcoder.com"
     },
     "test": {
-      "primary": "sdkwork.com"
+      "primary": "birdcoder.com"
     },
     "staging": {
-      "primary": "sdkwork.com"
+      "primary": "birdcoder.com"
     },
     "demo": {
-      "primary": "sdkwork.com"
+      "primary": "birdcoder.com"
     }
   }
 }
