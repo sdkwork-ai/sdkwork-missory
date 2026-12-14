@@ -16,8 +16,10 @@
   "dependencies": {
     "@sdkwork/missory-h5-core": "workspace:*",
     "@sdkwork/missory-h5-commons": "workspace:*",
-    "react": "catalog:",
-    "react-dom": "catalog:",
     "react-router-dom": "catalog:"
+  },
+  "peerDependencies": {
+    "react": "catalog:",
+    "react-dom": "catalog:"
   }
 }

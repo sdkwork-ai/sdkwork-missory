@@ -15,8 +15,10 @@
     "./styles.css": "./src/styles.css"
   },
   "dependencies": {
-    "react": "catalog:",
-    "react-dom": "catalog:",
     "react-router-dom": "catalog:"
+  },
+  "peerDependencies": {
+    "react": "catalog:",
+    "react-dom": "catalog:"
   }
 }
