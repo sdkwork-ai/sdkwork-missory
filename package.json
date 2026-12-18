@@ -3,7 +3,7 @@
   "private": true,
   "license": "AGPL-3.0-or-later",
   "type": "module",
-  "packageManager": "pnpm@10.33.0",
+  "packageManager": "pnpm@12.29.0",
   "engines": {
     "node": ">=22"
   },
@@ -86,14 +86,6 @@
     "db:materialize:contract": "node ../sdkwork-specs/tools/materialize-database-contract-from-baseline.mjs --root . --baseline database/ddl/baseline/postgres/0001_missory_baseline.sql --module-id missory --owner sdkwork-missory --prefixes missory_ --engines postgres",
     "test:e2e-login": "node scripts/e2e/login-flow.e2e.mjs",
     "check:release-access-token:require-anchor": "node ../sdkwork-specs/tools/check-release-access-token-env.mjs --root . --require-anchor"
-  },
-  "pnpm": {
-    "overrides": {
-      "@sdkwork/sdk-common": "workspace:*",
-      "@sdkwork/utils": "workspace:*",
-      "react": "19.3.1",
-      "react-dom": "19.3.1"
-    }
   },
   "devDependencies": {
     "typescript": "catalog:",
