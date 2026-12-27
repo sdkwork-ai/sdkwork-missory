@@ -146,3 +146,10 @@ CREATE TABLE IF NOT EXISTS missory_reminder_state (
 );
 
 COMMIT;
+
+-- Reference/FK and tenant-scope supporting indexes (DATABASE_SPEC.md section 10.1,
+-- DB180; baseline parity with 0001_missory_reference_indexes).
+CREATE INDEX IF NOT EXISTS idx_missory_relationship_person_id
+    ON missory_relationship (person_id);
+CREATE INDEX IF NOT EXISTS idx_missory_memory_person_id
+    ON missory_memory (person_id);
