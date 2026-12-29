@@ -4,7 +4,7 @@
   "oem": {
     "key": "aidaxuesheng",
     "domain": "aidaxuesheng.com",
-    "bindingSha256": "85dc485374049add036f43147706e28946828b3ed6766a05a9460c6e396d21ae",
+    "bindingSha256": "2e0717c5ae860fadb9384c5f4578a357657c55fe14619944a0aba107c78c5ab0",
     "bindingPath": "etc/oem/aidaxuesheng/oem.json"
   },
   "files": [
@@ -13,7 +13,7 @@
       "format": "flutter",
       "profileId": "cloud.demo",
       "runtimeTarget": "flutter-android",
-      "sha256": "40628e00840e333aa9917883499e5d20f547737386c418b8bb9b5f103f4e85ea",
+      "sha256": "ce7c45a33780c4588f1c9d219489512043e05b62e07684172692ffdf35b922d1",
       "surfaceId": "sdkwork-missory-flutter-mobile"
     },
     {
@@ -21,7 +21,7 @@
       "format": "flutter",
       "profileId": "cloud.development",
       "runtimeTarget": "flutter-android",
-      "sha256": "1ec23eac99539bf7e541996087867e9935e31fff2f3743a05d7d8532b2a2c803",
+      "sha256": "e9e58820d98e0f9e3fb83d44e13a87e5159ae726c271b47402202dd4acadd178",
       "surfaceId": "sdkwork-missory-flutter-mobile"
     },
     {
@@ -29,7 +29,7 @@
       "format": "flutter",
       "profileId": "cloud.production",
       "runtimeTarget": "flutter-android",
-      "sha256": "74a0759bfe7b456ee62a72371c3126b7b5668372debe4ceb75aaa0f91ea548af",
+      "sha256": "0b12d32c76782f212da4a9ace5b2642573120155c98106e83201a6cada5a0df3",
       "surfaceId": "sdkwork-missory-flutter-mobile"
     },
     {
@@ -37,7 +37,7 @@
       "format": "flutter",
       "profileId": "cloud.staging",
       "runtimeTarget": "flutter-android",
-      "sha256": "81062ca8762cd33e7eea653fba5064d6597062b16ca4e95ad5f0a50b288da118",
+      "sha256": "dec80fd08339f5729babacff48c4bb736fadf00e0ca0daa6e0c3e86ae9edeb1d",
       "surfaceId": "sdkwork-missory-flutter-mobile"
     },
     {
@@ -45,7 +45,7 @@
       "format": "flutter",
       "profileId": "cloud.test",
       "runtimeTarget": "flutter-android",
-      "sha256": "9bd448ef9c463ed717dad0636d94fdfe37ee70490071513d8872b5874822f42e",
+      "sha256": "220601a05c4964d5cf9659dd298e5fa84d79361ec1235facd2641132a20c2792",
       "surfaceId": "sdkwork-missory-flutter-mobile"
     },
     {
@@ -53,7 +53,7 @@
       "format": "flutter",
       "profileId": "standalone.demo",
       "runtimeTarget": "flutter-android",
-      "sha256": "47216b37783ae9da6e1ead9d228fe7a6765bb1a568285c860f9c79ac6265cf06",
+      "sha256": "3ba3644db711255c38623fdeec2b60d8a94c800da132ef9850b40a6182a96be2",
       "surfaceId": "sdkwork-missory-flutter-mobile"
     },
     {
@@ -61,7 +61,7 @@
       "format": "flutter",
       "profileId": "standalone.development",
       "runtimeTarget": "flutter-android",
-      "sha256": "ed5a591c781e92011f911af261b12885712d252db0ed0466bd15d7ceb129be17",
+      "sha256": "91b0e28b20670db3ac910fbef4bbb81d1c3e39d1a2ace0f176b47c7d977cf2f0",
       "surfaceId": "sdkwork-missory-flutter-mobile"
     },
     {
@@ -69,7 +69,7 @@
       "format": "flutter",
       "profileId": "standalone.production",
       "runtimeTarget": "flutter-android",
-      "sha256": "8875112df0a1ba3500626a147488d829322cbcc92fef19067f0bc0a0260924d6",
+      "sha256": "4f2005e07b4de6d97e86d66d50fb7c77e6ba770a261e1a00e4a531873ee67b52",
       "surfaceId": "sdkwork-missory-flutter-mobile"
     },
     {
@@ -77,7 +77,7 @@
       "format": "flutter",
       "profileId": "standalone.staging",
       "runtimeTarget": "flutter-android",
-      "sha256": "34e65d61ec5e5ff93d56e727c8bb7053a825fda674a0c2a0ddcbbb766841ed99",
+      "sha256": "77dfdd7fb629b086cf82d8a8520df8939b92f741003e375bd7f67decf011476d",
       "surfaceId": "sdkwork-missory-flutter-mobile"
     },
     {
@@ -85,7 +85,7 @@
       "format": "flutter",
       "profileId": "standalone.test",
       "runtimeTarget": "flutter-android",
-      "sha256": "54a726fec8713b7caf8b65eeb5f69bf2ced85a5512514f39dd47af9db17add8c",
+      "sha256": "858cfca650620c44e1301eae6ff110b0bf06f4ae5e8c495e3f43a321b9131981",
       "surfaceId": "sdkwork-missory-flutter-mobile"
     },
     {
@@ -93,7 +93,7 @@
       "format": "vite",
       "profileId": "cloud.demo",
       "runtimeTarget": "browser",
-      "sha256": "297c855827146b0c1d23002882bf23ce725438e85565d5c3399da0a9da2dafe8",
+      "sha256": "478b48d0c844568b2062bd4d54aefe8a41146a17a1b665a9513c1d4596d8c81b",
       "surfaceId": "sdkwork-missory-h5"
     },
     {
@@ -101,7 +101,7 @@
       "format": "vite",
       "profileId": "cloud.development",
       "runtimeTarget": "browser",
-      "sha256": "cb84b5d296fd3337d76b39237e338b050ba530f9d5f3fcda1972a1632636a23f",
+      "sha256": "03b0c21d4d3dab65a8c5abb2f56c82949736fdbb8f14b46b11d479c41f55386d",
       "surfaceId": "sdkwork-missory-h5"
     },
     {
@@ -109,7 +109,7 @@
       "format": "vite",
       "profileId": "cloud.production",
       "runtimeTarget": "browser",
-      "sha256": "6d80e84574785f25088d9909b71d2bc7d297e49e8134e5d9882b727be5e185eb",
+      "sha256": "358e8c102d3db60342e82d8ee2393e246c78cc0c402d82ea2f49fefbe04cd160",
       "surfaceId": "sdkwork-missory-h5"
     },
     {
@@ -117,7 +117,7 @@
       "format": "vite",
       "profileId": "cloud.staging",
       "runtimeTarget": "browser",
-      "sha256": "d4f88276afd6669701b4c9323b3609b9d2c89647f8b48354b269e8fdd2720e77",
+      "sha256": "1c8f5eb0f8245f25d5cc7bcd653bd360a085897c1d3d4e5b59acdc931878cd94",
       "surfaceId": "sdkwork-missory-h5"
     },
     {
@@ -125,7 +125,7 @@
       "format": "vite",
       "profileId": "cloud.test",
       "runtimeTarget": "browser",
-      "sha256": "a9e44d440a1bdc50fbbb5915fb2f8017df210256b0835c061fcdf00d53ddaeab",
+      "sha256": "feb6bb56bf530eecb35746584157849206f7e36352eac8a9312c05699774f9d5",
       "surfaceId": "sdkwork-missory-h5"
     },
     {
@@ -133,7 +133,7 @@
       "format": "vite",
       "profileId": "standalone.demo",
       "runtimeTarget": "browser",
-      "sha256": "124f46e14c0929f747d0658886a737bf2ddd598340474a16e4a4b61e6720eb5d",
+      "sha256": "f29eb402492285e471c2c3ade9a0e2a2c078872c8c88f0c887471fae96302113",
       "surfaceId": "sdkwork-missory-h5"
     },
     {
@@ -141,7 +141,7 @@
       "format": "vite",
       "profileId": "standalone.development",
       "runtimeTarget": "browser",
-      "sha256": "538253682973fa858ed5c575e66f24adbac9abc91d2d17af6186631aeb6ef640",
+      "sha256": "531b893f3fd0149ec2c722e15c6eaf9da602736fb135bb97fa8340d0b99056b5",
       "surfaceId": "sdkwork-missory-h5"
     },
     {
@@ -149,7 +149,7 @@
       "format": "vite",
       "profileId": "standalone.production",
       "runtimeTarget": "browser",
-      "sha256": "93db8bbfaa53becd6f870c516dc2a619e2b78d8450f73490634626f03cac120b",
+      "sha256": "e4ea5f55d039256b842d64579f0f52ac058908a0abe98405d24d7b59e7a862a8",
       "surfaceId": "sdkwork-missory-h5"
     },
     {
@@ -157,7 +157,7 @@
       "format": "vite",
       "profileId": "standalone.staging",
       "runtimeTarget": "browser",
-      "sha256": "f1287b0b380e2e3fc27ccf8015fd7859addec446e5753053ac652318195e20c7",
+      "sha256": "fb4fd2b622a8113dd5981be7e7269a433e28e988a157327f17db3a97d8860d84",
       "surfaceId": "sdkwork-missory-h5"
     },
     {
@@ -165,7 +165,7 @@
       "format": "vite",
       "profileId": "standalone.test",
       "runtimeTarget": "browser",
-      "sha256": "7fd296bc8480a0a1da3bd427f78d2976db5ac746a862d48d275dc42c7036eab4",
+      "sha256": "f4ce752fab778bc4994e6a9598a39e6694ac764cd632b7168c3f89da39b7c654",
       "surfaceId": "sdkwork-missory-h5"
     },
     {
@@ -173,7 +173,7 @@
       "format": "mini-program",
       "profileId": "cloud.demo",
       "runtimeTarget": "mini-program",
-      "sha256": "36d3fd866bca69471d6d874e4d63a62b38a6fde3ec9983e3dede34c242e61f1c",
+      "sha256": "574b7fc5c627679b54ed0b60b60ce552f1aaa883954bfa679ac25df1c16d8ea7",
       "surfaceId": "sdkwork-missory-mini-program"
     },
     {
@@ -181,7 +181,7 @@
       "format": "mini-program",
       "profileId": "cloud.development",
       "runtimeTarget": "mini-program",
-      "sha256": "2285110ab0388621e4387c4a41e3d2648bd340a94afdc83578b56082c46e2e54",
+      "sha256": "cb05c0002a73b37df3f56423dc174b5440f3cb75486164f566ecc68eff301d9e",
       "surfaceId": "sdkwork-missory-mini-program"
     },
     {
@@ -189,7 +189,7 @@
       "format": "mini-program",
       "profileId": "cloud.production",
       "runtimeTarget": "mini-program",
-      "sha256": "c8253fd712faf1bab9a0808c5de40603ec05230e32cc827e0d7cf1c2546fb6f7",
+      "sha256": "ae198959ee7792639d895d2ce6edadb9d185bf39816f616c14fbbd230ee13cce",
       "surfaceId": "sdkwork-missory-mini-program"
     },
     {
@@ -197,7 +197,7 @@
       "format": "mini-program",
       "profileId": "cloud.staging",
       "runtimeTarget": "mini-program",
-      "sha256": "f89cfdb4a302be53051c6230c7a7548fb51069824cf2c15114bb82b583c2b949",
+      "sha256": "be4130a49c9c37672d418bf7c2922d05382095e21007766c9ba05326f0c48b24",
       "surfaceId": "sdkwork-missory-mini-program"
     },
     {
@@ -205,7 +205,7 @@
       "format": "mini-program",
       "profileId": "cloud.test",
       "runtimeTarget": "mini-program",
-      "sha256": "ec8c12a3b49c89154756a22731a9794f493a6a677a581567e37576bf9ff2a967",
+      "sha256": "b2b7279b51348a333d234c8366511d7003b8c06aa55f8d8b9af04b15a664b60f",
       "surfaceId": "sdkwork-missory-mini-program"
     },
     {
@@ -213,7 +213,7 @@
       "format": "mini-program",
       "profileId": "standalone.demo",
       "runtimeTarget": "mini-program",
-      "sha256": "49c48de15c452f6c04ba44d1585eaaa4c784724931d658909fd434546522460a",
+      "sha256": "1edba5723997481729155fd56d7fb9d2bc40d0aca7eb46b70580889e5066ef1b",
       "surfaceId": "sdkwork-missory-mini-program"
     },
     {
@@ -221,7 +221,7 @@
       "format": "mini-program",
       "profileId": "standalone.development",
       "runtimeTarget": "mini-program",
-      "sha256": "af6d9e0d3093e2589cc6b7f4cca71892b5aafc95309b88a81048190b75aac328",
+      "sha256": "e56b847927fc776ec01d5a9fbaeb0e9927083535ac2b1ac31fff07a1831536f0",
       "surfaceId": "sdkwork-missory-mini-program"
     },
     {
@@ -229,7 +229,7 @@
       "format": "mini-program",
       "profileId": "standalone.production",
       "runtimeTarget": "mini-program",
-      "sha256": "ca6b7b5c6f32f720ce0d71b3214bd5355902c80378bbab5e1930b27dae5307cd",
+      "sha256": "4d3f8052d01ac40322acf04e4960fea0ad111360dd1f5c422928a39dc4a1aaae",
       "surfaceId": "sdkwork-missory-mini-program"
     },
     {
@@ -237,7 +237,7 @@
       "format": "mini-program",
       "profileId": "standalone.staging",
       "runtimeTarget": "mini-program",
-      "sha256": "51ff5caa321a99ed5be48f78271f92d08fed3fc29f603947840b9ffd1443d505",
+      "sha256": "7e06966349ee609d98fd26f91bd3ecb666fdc03b58e3497a58ff458a6b9de1df",
       "surfaceId": "sdkwork-missory-mini-program"
     },
     {
@@ -245,7 +245,7 @@
       "format": "mini-program",
       "profileId": "standalone.test",
       "runtimeTarget": "mini-program",
-      "sha256": "4a9be588ba23add175c722d3575c1d8d96e2bf157992dd1a49ef0eeaea1cdc41",
+      "sha256": "a587472527efe4af194a67c88090fb585356775461a981536054888a4f45a297",
       "surfaceId": "sdkwork-missory-mini-program"
     },
     {
@@ -253,7 +253,7 @@
       "format": "vite",
       "profileId": "cloud.demo",
       "runtimeTarget": "browser",
-      "sha256": "7eb5c6ff6bdac2d79b0287c71ff6fe9b5cbe6a3c31640d9fd0178581350e57f2",
+      "sha256": "5d459e52c64dcc724f106153c38a34a836eb516f7561c3bc1d8a9c205c027255",
       "surfaceId": "sdkwork-missory-pc"
     },
     {
@@ -261,7 +261,7 @@
       "format": "vite",
       "profileId": "cloud.development",
       "runtimeTarget": "browser",
-      "sha256": "ea2ca4ed19cfd673e6fc31d26c3ad041d79e39dfe8847d3e1fc42a62cbcfcece",
+      "sha256": "fb229960e7487106f3f2dc1c9ba6c4c1b2a70c5f3bd933813006c7191ca8930b",
       "surfaceId": "sdkwork-missory-pc"
     },
     {
@@ -269,7 +269,7 @@
       "format": "vite",
       "profileId": "cloud.production",
       "runtimeTarget": "browser",
-      "sha256": "a5de7ecc5eacfb6171d887e3cd7cf248de4d759c612be08c7ea4796a74327245",
+      "sha256": "c23f5d1ef0fa7de048634448eb99aee3d5ad6c0eba5e50590cbe257fe9cc5754",
       "surfaceId": "sdkwork-missory-pc"
     },
     {
@@ -277,7 +277,7 @@
       "format": "vite",
       "profileId": "cloud.staging",
       "runtimeTarget": "browser",
-      "sha256": "0d41a3c65c261fede71e86061886caf804de48df895a1ef9ec7477e357431f88",
+      "sha256": "02575624fc5a6e3d6f68bfbdb62dfcdb55c4b94c8ba41d19d82e573f1e1dea99",
       "surfaceId": "sdkwork-missory-pc"
     },
     {
@@ -285,7 +285,7 @@
       "format": "vite",
       "profileId": "cloud.test",
       "runtimeTarget": "browser",
-      "sha256": "5d7a2dbf9f4efee6795e7515d7c0bed26c123372601854da630e0180fe4377c1",
+      "sha256": "3bcff84210e9dd63d824bb3fbdbc13c6ae1755a43b4d0af75022f31c7fe96f03",
       "surfaceId": "sdkwork-missory-pc"
     },
     {
@@ -293,7 +293,7 @@
       "format": "vite",
       "profileId": "standalone.demo",
       "runtimeTarget": "browser",
-      "sha256": "6f6fb0f02163a53fd5b3857d524bb3e219b5cceb6320bb7f29d28a1add58b93a",
+      "sha256": "39a630827187ecfb5e043ded74e9e047461c8d67720618740c119f6df5e276b0",
       "surfaceId": "sdkwork-missory-pc"
     },
     {
@@ -301,7 +301,7 @@
       "format": "vite",
       "profileId": "standalone.development",
       "runtimeTarget": "browser",
-      "sha256": "255e5dc82f549f7d2fb8653b663c551f0c165844734b533cf4c2aee351887f90",
+      "sha256": "bb970f35ac10af599d03a2f805e2bcb0d70e4e9ce050030bf2f95e7259cd9f86",
       "surfaceId": "sdkwork-missory-pc"
     },
     {
@@ -309,7 +309,7 @@
       "format": "vite",
       "profileId": "standalone.production",
       "runtimeTarget": "browser",
-      "sha256": "fc14b087dc0cee92cd1b4912a185ea1c5c365e93e9e58a4aea07d68659618a10",
+      "sha256": "5c1914d94b9ddab17591d0e4901d5ff957fc9cb019e214f3e8b09c842cba6950",
       "surfaceId": "sdkwork-missory-pc"
     },
     {
@@ -317,7 +317,7 @@
       "format": "vite",
       "profileId": "standalone.staging",
       "runtimeTarget": "browser",
-      "sha256": "06c9f3e6e4dbce9090dae0fb0c1d7453df6fede7e352775bd496e809959efcf3",
+      "sha256": "d2a77bf994b21b42fd2d754738a61e7d586ce5b11465929a90719fd967978d21",
       "surfaceId": "sdkwork-missory-pc"
     },
     {
@@ -325,7 +325,7 @@
       "format": "vite",
       "profileId": "standalone.test",
       "runtimeTarget": "browser",
-      "sha256": "ad9bf90fd8f5a21db1ee3cc1d07f184aae94a7c6e0f60fa30b932fbd5a7bb7ff",
+      "sha256": "76cb59ebbd4a52164840a0e37a958f11b296179e492fce07d491faff6dfd7be4",
       "surfaceId": "sdkwork-missory-pc"
     }
   ]
