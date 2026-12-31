@@ -1,0 +1,458 @@
+{
+  "schemaVersion": 1,
+  "kind": "sdkwork.sdk.capabilities",
+  "templateVersion": "1",
+  "sourceFingerprint": "sha256:ae0f22445f836c5b0a2042c6d080b41f6b8dc6d0e001809b36b4e714f076dc5b",
+  "generatedBy": "sdkwork-specs/tools/sync-sdk-docs.mjs",
+  "sdkFamily": "sdkwork-missory-app-sdk",
+  "sdkName": "sdkwork-missory-app-sdk",
+  "title": "SDKWork Missory App SDK",
+  "sdkOwner": "sdkwork-missory",
+  "apiAuthority": "sdkwork-missory-app-api",
+  "apiPrefix": "/app/v3/api",
+  "surface": "app-api",
+  "protocol": "http-openapi",
+  "authModes": [
+    "dual-token"
+  ],
+  "primaryClient": "SdkworkMissoryAppClient",
+  "packageName": "@sdkwork/missory-app-sdk",
+  "languages": [
+    {
+      "language": "typescript",
+      "packageName": "@sdkwork/missory-app-sdk",
+      "transportPackageName": "sdkwork-missory-app-sdk-generated-typescript",
+      "workspace": "sdkwork-missory-app-sdk-typescript",
+      "generatedOutput": "sdkwork-missory-app-sdk-typescript/generated/server-openapi",
+      "generatedReadme": "sdkwork-missory-app-sdk-typescript/generated/server-openapi/README.md",
+      "install": "npm install @sdkwork/missory-app-sdk",
+      "status": "materialized",
+      "version": null
+    },
+    {
+      "language": "dart",
+      "packageName": "sdkwork_missory_app_sdk",
+      "transportPackageName": "sdkwork_missory_app_sdk",
+      "workspace": "sdkwork-missory-app-sdk-dart",
+      "generatedOutput": "sdkwork-missory-app-sdk-dart/generated/server-openapi",
+      "generatedReadme": "sdkwork-missory-app-sdk-dart/generated/server-openapi/README.md",
+      "install": "dart pub add sdkwork_missory_app_sdk",
+      "status": "materialized",
+      "version": null
+    }
+  ],
+  "resources": [
+    {
+      "name": "missory.dataExports",
+      "tag": "missory",
+      "operations": [
+        {
+          "operationId": "dataExports.create",
+          "callPath": "missory.dataExports.create",
+          "action": "create",
+          "httpMethod": "POST",
+          "path": "/app/v3/api/missory/data_exports",
+          "auth": "dual-token",
+          "summary": "Create a whole-account data export document (privacy: data export)."
+        }
+      ]
+    },
+    {
+      "name": "missory.home.today",
+      "tag": "missory",
+      "operations": [
+        {
+          "operationId": "home.today.list",
+          "callPath": "missory.home.today.list",
+          "action": "list",
+          "httpMethod": "GET",
+          "path": "/app/v3/api/missory/home/today",
+          "auth": "dual-token",
+          "summary": "Home digest — today relations, recent memories, recent persons."
+        }
+      ]
+    },
+    {
+      "name": "missory.memories",
+      "tag": "missory",
+      "operations": [
+        {
+          "operationId": "memories.list",
+          "callPath": "missory.memories.list",
+          "action": "list",
+          "httpMethod": "GET",
+          "path": "/app/v3/api/missory/memories",
+          "auth": "dual-token",
+          "summary": "List memories with person/type/status/origin/keyword filters."
+        },
+        {
+          "operationId": "memories.create",
+          "callPath": "missory.memories.create",
+          "action": "create",
+          "httpMethod": "POST",
+          "path": "/app/v3/api/missory/memories",
+          "auth": "dual-token",
+          "summary": "Record a memory manually."
+        },
+        {
+          "operationId": "memories.extract",
+          "callPath": "missory.memories.extract",
+          "action": "extract",
+          "httpMethod": "POST",
+          "path": "/app/v3/api/missory/memories/extract",
+          "auth": "dual-token",
+          "summary": "Extract candidate memories from free text (AI assist, candidates only)."
+        },
+        {
+          "operationId": "memories.retrieve",
+          "callPath": "missory.memories.retrieve",
+          "action": "retrieve",
+          "httpMethod": "GET",
+          "path": "/app/v3/api/missory/memories/{memoryId}",
+          "auth": "dual-token",
+          "summary": "Retrieve one memory including source and inference metadata."
+        },
+        {
+          "operationId": "memories.update",
+          "callPath": "missory.memories.update",
+          "action": "update",
+          "httpMethod": "PUT",
+          "path": "/app/v3/api/missory/memories/{memoryId}",
+          "auth": "dual-token",
+          "summary": "Update one memory."
+        },
+        {
+          "operationId": "memories.delete",
+          "callPath": "missory.memories.delete",
+          "action": "delete",
+          "httpMethod": "DELETE",
+          "path": "/app/v3/api/missory/memories/{memoryId}",
+          "auth": "dual-token",
+          "summary": "Delete one memory."
+        },
+        {
+          "operationId": "memories.confirm",
+          "callPath": "missory.memories.confirm",
+          "action": "confirm",
+          "httpMethod": "POST",
+          "path": "/app/v3/api/missory/memories/{memoryId}/confirm",
+          "auth": "dual-token",
+          "summary": "Confirm a candidate or inference memory into a user-confirmed fact."
+        },
+        {
+          "operationId": "memories.reject",
+          "callPath": "missory.memories.reject",
+          "action": "reject",
+          "httpMethod": "POST",
+          "path": "/app/v3/api/missory/memories/{memoryId}/reject",
+          "auth": "dual-token",
+          "summary": "Reject a candidate or inference memory."
+        }
+      ]
+    },
+    {
+      "name": "missory.myProfile",
+      "tag": "missory",
+      "operations": [
+        {
+          "operationId": "myProfile.retrieve",
+          "callPath": "missory.myProfile.retrieve",
+          "action": "retrieve",
+          "httpMethod": "GET",
+          "path": "/app/v3/api/missory/my_profile",
+          "auth": "dual-token",
+          "summary": "Retrieve the owner profile of the current user."
+        },
+        {
+          "operationId": "myProfile.update",
+          "callPath": "missory.myProfile.update",
+          "action": "update",
+          "httpMethod": "PUT",
+          "path": "/app/v3/api/missory/my_profile",
+          "auth": "dual-token",
+          "summary": "Update the owner profile of the current user."
+        }
+      ]
+    },
+    {
+      "name": "missory.persons",
+      "tag": "missory",
+      "operations": [
+        {
+          "operationId": "persons.list",
+          "callPath": "missory.persons.list",
+          "action": "list",
+          "httpMethod": "GET",
+          "path": "/app/v3/api/missory/persons",
+          "auth": "dual-token",
+          "summary": "List persons with optional keyword and relationship-type filters."
+        },
+        {
+          "operationId": "persons.create",
+          "callPath": "missory.persons.create",
+          "action": "create",
+          "httpMethod": "POST",
+          "path": "/app/v3/api/missory/persons",
+          "auth": "dual-token",
+          "summary": "Create a person."
+        },
+        {
+          "operationId": "persons.retrieve",
+          "callPath": "missory.persons.retrieve",
+          "action": "retrieve",
+          "httpMethod": "GET",
+          "path": "/app/v3/api/missory/persons/{personId}",
+          "auth": "dual-token",
+          "summary": "Retrieve a person with relationships, recent memories, and stats."
+        },
+        {
+          "operationId": "persons.update",
+          "callPath": "missory.persons.update",
+          "action": "update",
+          "httpMethod": "PUT",
+          "path": "/app/v3/api/missory/persons/{personId}",
+          "auth": "dual-token",
+          "summary": "Update a person."
+        },
+        {
+          "operationId": "persons.delete",
+          "callPath": "missory.persons.delete",
+          "action": "delete",
+          "httpMethod": "DELETE",
+          "path": "/app/v3/api/missory/persons/{personId}",
+          "auth": "dual-token",
+          "summary": "Delete a person and its owned relationships and memory links."
+        }
+      ]
+    },
+    {
+      "name": "missory.persons.timeline",
+      "tag": "missory",
+      "operations": [
+        {
+          "operationId": "persons.timeline.list",
+          "callPath": "missory.persons.timeline.list",
+          "action": "list",
+          "httpMethod": "GET",
+          "path": "/app/v3/api/missory/persons/{personId}/timeline",
+          "auth": "dual-token",
+          "summary": "Relationship timeline for one person."
+        }
+      ]
+    },
+    {
+      "name": "missory.relationships",
+      "tag": "missory",
+      "operations": [
+        {
+          "operationId": "relationships.create",
+          "callPath": "missory.relationships.create",
+          "action": "create",
+          "httpMethod": "POST",
+          "path": "/app/v3/api/missory/persons/{personId}/relationships",
+          "auth": "dual-token",
+          "summary": "Add or update the owner-to-person relationship."
+        },
+        {
+          "operationId": "relationships.delete",
+          "callPath": "missory.relationships.delete",
+          "action": "delete",
+          "httpMethod": "DELETE",
+          "path": "/app/v3/api/missory/persons/{personId}/relationships/{relationshipId}",
+          "auth": "dual-token",
+          "summary": "Remove one relationship edge."
+        }
+      ]
+    },
+    {
+      "name": "missory.reminders",
+      "tag": "missory",
+      "operations": [
+        {
+          "operationId": "reminders.list",
+          "callPath": "missory.reminders.list",
+          "action": "list",
+          "httpMethod": "GET",
+          "path": "/app/v3/api/missory/reminders",
+          "auth": "dual-token",
+          "summary": "List derived reminders (long-uncontacted, birthday, commitment, events)."
+        },
+        {
+          "operationId": "reminders.dismiss",
+          "callPath": "missory.reminders.dismiss",
+          "action": "dismiss",
+          "httpMethod": "POST",
+          "path": "/app/v3/api/missory/reminders/{reminderId}/dismiss",
+          "auth": "dual-token",
+          "summary": "Dismiss a derived reminder."
+        },
+        {
+          "operationId": "reminders.snooze",
+          "callPath": "missory.reminders.snooze",
+          "action": "snooze",
+          "httpMethod": "POST",
+          "path": "/app/v3/api/missory/reminders/{reminderId}/snooze",
+          "auth": "dual-token",
+          "summary": "Snooze a derived reminder for a number of days."
+        }
+      ]
+    },
+    {
+      "name": "missory.stories",
+      "tag": "missory",
+      "operations": [
+        {
+          "operationId": "stories.list",
+          "callPath": "missory.stories.list",
+          "action": "list",
+          "httpMethod": "GET",
+          "path": "/app/v3/api/missory/stories",
+          "auth": "dual-token",
+          "summary": "List stories."
+        },
+        {
+          "operationId": "stories.create",
+          "callPath": "missory.stories.create",
+          "action": "create",
+          "httpMethod": "POST",
+          "path": "/app/v3/api/missory/stories",
+          "auth": "dual-token",
+          "summary": "Create a story bundling participants, events, and memories."
+        },
+        {
+          "operationId": "stories.retrieve",
+          "callPath": "missory.stories.retrieve",
+          "action": "retrieve",
+          "httpMethod": "GET",
+          "path": "/app/v3/api/missory/stories/{storyId}",
+          "auth": "dual-token",
+          "summary": "Retrieve one story with its timeline."
+        },
+        {
+          "operationId": "stories.update",
+          "callPath": "missory.stories.update",
+          "action": "update",
+          "httpMethod": "PUT",
+          "path": "/app/v3/api/missory/stories/{storyId}",
+          "auth": "dual-token",
+          "summary": "Update one story."
+        },
+        {
+          "operationId": "stories.delete",
+          "callPath": "missory.stories.delete",
+          "action": "delete",
+          "httpMethod": "DELETE",
+          "path": "/app/v3/api/missory/stories/{storyId}",
+          "auth": "dual-token",
+          "summary": "Delete one story."
+        }
+      ]
+    },
+    {
+      "name": "missoryAssistant.assistant",
+      "tag": "missoryAssistant",
+      "operations": [
+        {
+          "operationId": "assistant.query",
+          "callPath": "missoryAssistant.assistant.query",
+          "action": "query",
+          "httpMethod": "POST",
+          "path": "/app/v3/api/missory/assistant/query",
+          "auth": "dual-token",
+          "summary": "Ask the social agent a person/relationship/memory question."
+        }
+      ]
+    },
+    {
+      "name": "missoryAssistant.assistant.briefings",
+      "tag": "missoryAssistant",
+      "operations": [
+        {
+          "operationId": "assistant.briefings.create",
+          "callPath": "missoryAssistant.assistant.briefings.create",
+          "action": "create",
+          "httpMethod": "POST",
+          "path": "/app/v3/api/missory/assistant/briefings",
+          "auth": "dual-token",
+          "summary": "Build a meeting briefing for one person."
+        }
+      ]
+    },
+    {
+      "name": "missoryAssistant.assistant.chatSummaries",
+      "tag": "missoryAssistant",
+      "operations": [
+        {
+          "operationId": "assistant.chatSummaries.create",
+          "callPath": "missoryAssistant.assistant.chatSummaries.create",
+          "action": "create",
+          "httpMethod": "POST",
+          "path": "/app/v3/api/missory/assistant/chat_summaries",
+          "auth": "dual-token",
+          "summary": "Summarize pasted chat text and produce candidate memories."
+        }
+      ]
+    },
+    {
+      "name": "missoryAssistant.assistant.messageDrafts",
+      "tag": "missoryAssistant",
+      "operations": [
+        {
+          "operationId": "assistant.messageDrafts.create",
+          "callPath": "missoryAssistant.assistant.messageDrafts.create",
+          "action": "create",
+          "httpMethod": "POST",
+          "path": "/app/v3/api/missory/assistant/message_drafts",
+          "auth": "dual-token",
+          "summary": "Draft a message (birthday, check-in) — draft only, never auto-sent."
+        }
+      ]
+    },
+    {
+      "name": "missoryAssistant.stories.summaries",
+      "tag": "missoryAssistant",
+      "operations": [
+        {
+          "operationId": "stories.summaries.create",
+          "callPath": "missoryAssistant.stories.summaries.create",
+          "action": "create",
+          "httpMethod": "POST",
+          "path": "/app/v3/api/missory/stories/{storyId}/summaries",
+          "auth": "dual-token",
+          "summary": "Create (or regenerate) the AI summary of a story."
+        }
+      ]
+    }
+  ],
+  "dependencies": [],
+  "docs": {
+    "readme": "README.md",
+    "agents": "AGENTS.md",
+    "capabilities": "sdk-capabilities.json",
+    "skill": "skills/missory-app-sdk-integration/SKILL.md",
+    "repoIndex": "sdks/README.md",
+    "generatedReadmes": [
+      "sdkwork-missory-app-sdk-typescript/generated/server-openapi/README.md",
+      "sdkwork-missory-app-sdk-dart/generated/server-openapi/README.md"
+    ]
+  },
+  "regenerate": {
+    "generate": null,
+    "syncDocs": "node ../sdkwork-specs/tools/sync-sdk-docs.mjs --repo .",
+    "checkDocs": "node ../sdkwork-specs/tools/check-sdk-docs-standard.mjs --repo .",
+    "verify": [
+      "pnpm sdk:check"
+    ]
+  },
+  "constraints": [
+    "no-raw-http-for-missing-methods",
+    "no-generated-output-edits",
+    "no-local-dto-forks",
+    "no-manual-auth-headers",
+    "no-tenant-selector-parameters",
+    "no-client-generated-trace-id",
+    "no-dependency-api-regeneration",
+    "no-backend-sdk-outside-backend-admin",
+    "no-hardcoded-credentials"
+  ]
+}

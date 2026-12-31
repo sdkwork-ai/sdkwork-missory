@@ -95,3 +95,11 @@ The gateway binds `127.0.0.1:8080` by default (`SDKWORK_MISSORY_APPLICATION_PUBL
 
 This repository follows the global standards in `../sdkwork-specs/` (single source of
 truth; never copied locally). The agent entrypoint is [AGENTS.md](AGENTS.md).
+
+<!-- sdkwork:open-source:start -->
+## License
+
+This repository is licensed under `AGPL-3.0-or-later`; see [LICENSE](LICENSE). When a `COMMERCIAL-LICENSE.md` file is present, it governs commercial licensing terms.
+
+SDK integration documentation starts at [sdks/README.md](sdks/README.md). Family-level agent guides live at `sdks/<family>/AGENTS.md` with machine-readable capability indexes at `sdks/<family>/sdk-capabilities.json`.
+<!-- sdkwork:open-source:end -->
