@@ -49,7 +49,9 @@
   "surfaces": {
     "application.public-ingress": {
       "connectivityPlane": "application",
-      "protocols": ["http"],
+      "protocols": [
+        "http"
+      ],
       "bindEnv": "SDKWORK_MISSORY_APPLICATION_PUBLIC_INGRESS_BIND",
       "httpUrlEnv": "SDKWORK_MISSORY_APPLICATION_PUBLIC_HTTP_URL"
     }
@@ -72,12 +74,16 @@
             "role": "api-standalone-gateway"
           }
         ],
-        "healthSurfaces": ["application.public-ingress"],
+        "healthSurfaces": [
+          "application.public-ingress"
+        ],
         "browserDeliveries": []
       },
       "cloud.development": {
         "processes": [],
-        "healthSurfaces": ["application.public-ingress"]
+        "healthSurfaces": [
+          "application.public-ingress"
+        ]
       },
       "cloud.production": {
         "processes": [
@@ -89,7 +95,9 @@
             "role": "api-standalone-gateway"
           }
         ],
-        "healthSurfaces": ["application.public-ingress"]
+        "healthSurfaces": [
+          "application.public-ingress"
+        ]
       },
       "standalone.production": {
         "processes": [
@@ -101,7 +109,9 @@
             "role": "api-standalone-gateway"
           }
         ],
-        "healthSurfaces": ["application.public-ingress"],
+        "healthSurfaces": [
+          "application.public-ingress"
+        ],
         "browserDeliveries": []
       },
       "standalone.test": {
@@ -114,7 +124,9 @@
             "role": "api-standalone-gateway"
           }
         ],
-        "healthSurfaces": ["application.public-ingress"],
+        "healthSurfaces": [
+          "application.public-ingress"
+        ],
         "browserDeliveries": []
       },
       "standalone.staging": {
@@ -127,12 +139,16 @@
             "role": "api-standalone-gateway"
           }
         ],
-        "healthSurfaces": ["application.public-ingress"],
+        "healthSurfaces": [
+          "application.public-ingress"
+        ],
         "browserDeliveries": []
       },
       "cloud.test": {
         "processes": [],
-        "healthSurfaces": ["application.public-ingress"]
+        "healthSurfaces": [
+          "application.public-ingress"
+        ]
       },
       "cloud.staging": {
         "processes": [
@@ -144,7 +160,9 @@
             "role": "api-standalone-gateway"
           }
         ],
-        "healthSurfaces": ["application.public-ingress"]
+        "healthSurfaces": [
+          "application.public-ingress"
+        ]
       },
       "standalone.demo": {
         "processes": [],
@@ -166,7 +184,9 @@
       "SDKWORK_MISSORY_BIND_ADDRESS",
       "SDKWORK_MISSORY_TOPOLOGY"
     ],
-    "cliFlags": ["--topology"],
+    "cliFlags": [
+      "--topology"
+    ],
     "vocabulary": {
       "hosting": [
         "self-hosted",
